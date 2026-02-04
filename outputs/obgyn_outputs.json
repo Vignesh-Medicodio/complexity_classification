@@ -1,0 +1,160 @@
+Chart 1:
+{
+  "rationale": "The chart presents a single diagnosis of pelvic floor relaxation with no diagnostic uncertainty or unresolved conditions. The diagnosis is clearly documented, and there is no indication of multiple interacting or competing diagnoses. The management plan is straightforward, with no procedures performed or ordered, and no prescription drug initiation or adjustment. The documentation is complete and internally consistent, with no ambiguity or need for coder inference. There are no comorbidities or risk factors that alter the evaluation or treatment. Therefore, the coding is fully straightforward, meeting all conditions for a Simple classification.",
+  "confidence_score": 95,
+  "complexity": "Simple",
+  "specialty": "obgyn",
+  "specialty_name": "OB/GYN",
+  "specialty_id": 3,
+  "facility_id": 71,
+  "report_type": "E&M",
+  "chart_record_id": "UVA26-62365",
+  "claim_id": "UVA26-62365",
+  "row_id": 71446,
+  "coding_mode": "d2b"
+}
+
+Chart 2:
+{
+  "rationale": "The chart involves three clinically active diagnoses: breast masses, depression screening, and bilirubin in urine. The breast masses are stable, and the depression is situational and improving, indicating no immediate diagnostic uncertainty. However, the need for repeat LFTs due to incomplete results introduces a minor level of diagnostic uncertainty. The encounter includes multiple data points that require synthesis, such as the breast ultrasound and LFTs, but there is no indication of complex decision-making or high-risk management. The documentation is largely consistent, with minor gaps in the LFT follow-up. The presence of multiple diagnoses and the need for follow-up testing elevate the complexity beyond Simple, but the absence of significant diagnostic uncertainty or complex management decisions keeps it from being Complex.",
+  "confidence_score": 85,
+  "complexity": "Medium",
+  "specialty": "obgyn",
+  "specialty_name": "OB/GYN",
+  "specialty_id": 3,
+  "facility_id": 72,
+  "report_type": "E&M",
+  "chart_record_id": "UVA26-63475",
+  "claim_id": "UVA26-63475",
+  "row_id": 71414,
+  "coding_mode": "d2b"
+}
+
+Chart 3:
+{
+  "rationale": "The encounter is primarily a routine annual gynecological exam with preventive screenings, including a Pap smear and depression screening. The diagnoses are limited to preventive and screening Z-codes, with no active medical conditions or diagnostic uncertainty present. There are no procedures beyond routine screenings, and the documentation is clear and straightforward. There is no indication of unresolved or evolving conditions, and the clinical context is purely preventive with no specialist coordination or complex decision-making required. Therefore, all conditions for a Simple classification are met.",
+  "confidence_score": 95,
+  "complexity": "Simple",
+  "specialty": "obgyn",
+  "specialty_name": "OB/GYN",
+  "specialty_id": 3,
+  "facility_id": 71,
+  "report_type": "E&M",
+  "chart_record_id": "UVA26-63601",
+  "claim_id": "UVA26-63601",
+  "row_id": 71436,
+  "coding_mode": "d2b"
+}
+
+Chart 4:
+{
+  "rationale": "The encounter is primarily a routine annual exam with preventive screenings, including gynecological examination, depression screening, breast screening, and osteoporosis screening. The diagnoses are preventive and screening Z-codes, which do not count towards the complexity. There are no active problem diagnoses requiring separate assessment or plan, and no diagnostic uncertainty or unresolved conditions are present. The documentation is clear and straightforward, with no ambiguity or need for coder inference. There is no indication of complex decision-making or risk management. Therefore, the coding is fully straightforward, meeting all conditions for a Simple classification.",
+  "confidence_score": 95,
+  "complexity": "Simple",
+  "specialty": "obgyn",
+  "specialty_name": "OB/GYN",
+  "specialty_id": 3,
+  "facility_id": 72,
+  "report_type": "E&M",
+  "chart_record_id": "UVA26-63226",
+  "claim_id": "UVA26-63226",
+  "row_id": 71419,
+  "coding_mode": "d2b"
+}
+
+Chart 5:
+{
+  "rationale": "The encounter is primarily a routine annual gynecological examination with preventive care and counseling. There are no clinically active diagnoses beyond the preventive and screening Z-codes, which do not count towards the diagnosis total. The documentation is clear, with no diagnostic uncertainty or unresolved conditions. There is no indication of complex decision-making or risk management. The procedures are routine and non-invasive, with no ambiguity in documentation. Therefore, all conditions for a Simple classification are met.",
+  "confidence_score": 95,
+  "complexity": "Simple",
+  "specialty": "obgyn",
+  "specialty_name": "OB/GYN",
+  "specialty_id": 3,
+  "facility_id": 72,
+  "report_type": "E&M",
+  "chart_record_id": "UVA26-63773",
+  "claim_id": "UVA26-63773",
+  "row_id": 71409,
+  "coding_mode": "d2b"
+}
+
+Chart 6:
+{
+  "rationale": "The encounter involves a routine annual gynecological exam with preventive and screening Z-codes, which do not count towards the diagnosis total. The primary diagnosis is clearly documented as an encounter for a gynecological examination without abnormal findings. There is no diagnostic uncertainty or unresolved conditions, and the documentation is straightforward and internally consistent. The procedures are limited to routine screenings, and there is no indication of complex decision-making or management. Therefore, the coding is fully straightforward, meeting all conditions for a Simple classification.",
+  "confidence_score": 95,
+  "complexity": "Simple",
+  "specialty": "obgyn",
+  "specialty_name": "OB/GYN",
+  "specialty_id": 3,
+  "facility_id": 72,
+  "report_type": "E&M",
+  "chart_record_id": "UVA26-62836",
+  "claim_id": "UVA26-62836",
+  "row_id": 71427,
+  "coding_mode": "d2b_edited"
+}
+
+Chart 7:
+{
+  "rationale": "The chart involves multiple interacting diagnoses, including a history of gestational hypertension and current management with Labetalol, which indicates ongoing management of a chronic condition. The patient self-adjusted medication, which suggests a level of diagnostic uncertainty and management complexity. Additionally, there is a combination of preventive care and problem-oriented evaluation, as the patient is planning for pregnancy and requires medication management. The presence of a bicuspid cardiac valve and the need for cardiology follow-up further complicates the clinical picture. These factors indicate a need for clinical judgment beyond routine preventive care, thus increasing the coding complexity.",
+  "confidence_score": 85,
+  "complexity": "Complex",
+  "specialty": "obgyn",
+  "specialty_name": "OB/GYN",
+  "specialty_id": 3,
+  "facility_id": 72,
+  "report_type": "E&M",
+  "chart_record_id": "UVA26-63423",
+  "claim_id": "UVA26-63423",
+  "row_id": 71416,
+  "coding_mode": "d2b_edited"
+}
+
+Chart 8:
+{
+  "rationale": "The chart involves a routine annual exam with preventive care and contraceptive counseling, which are straightforward and do not increase complexity. There are two clinically active diagnoses: contraceptive education and vaginal discharge. The use of Z-codes for preventive care and screening does not count towards the diagnosis total. There is no diagnostic uncertainty or unresolved conditions, and the documentation is clear and internally consistent. The procedures are routine and non-invasive, with no complex modifiers or ambiguity. Therefore, the coding is fully straightforward, meeting all conditions for a Simple classification.",
+  "confidence_score": 95,
+  "complexity": "Simple",
+  "specialty": "obgyn",
+  "specialty_name": "OB/GYN",
+  "specialty_id": 3,
+  "facility_id": 72,
+  "report_type": "E&M",
+  "chart_record_id": "UVA26-63607",
+  "claim_id": "UVA26-63607",
+  "row_id": 71411,
+  "coding_mode": "d2b_edited"
+}
+
+Chart 9:
+{
+  "rationale": "The chart involves a routine annual exam for a postmenopausal patient with no active medical problems requiring complex management. The diagnoses are straightforward and include preventive and screening Z-codes, which do not count towards complexity. There is no diagnostic uncertainty or unresolved conditions. The procedures are routine screenings, and there is no indication of complex decision-making or risk management. The documentation is clear and consistent, with no need for coder inference or reconciliation. Therefore, the coding is fully straightforward, meeting all conditions for a Simple classification.",
+  "confidence_score": 95,
+  "complexity": "Simple",
+  "specialty": "obgyn",
+  "specialty_name": "OB/GYN",
+  "specialty_id": 3,
+  "facility_id": 71,
+  "report_type": "E&M",
+  "chart_record_id": "UVA26-62966",
+  "claim_id": "UVA26-62966",
+  "row_id": 71441,
+  "coding_mode": "d2b_edited"
+}
+
+Chart 10:
+{
+  "rationale": "The encounter is primarily a routine annual postmenopausal exam with preventive screenings, including gynecological examination, breast cancer screening, and depression screening. The diagnoses are preventive and screening Z-codes, which do not count towards the total clinically active diagnoses. There is no diagnostic uncertainty or unresolved conditions present. The procedures are routine screenings without complexity or ambiguity. The documentation is complete and straightforward, with no need for coder inference or reconciliation. There are no comorbidities or risk factors that alter the evaluation or treatment. Therefore, the coding is fully straightforward, meeting all conditions for a Simple classification.",
+  "confidence_score": 95,
+  "complexity": "Simple",
+  "specialty": "obgyn",
+  "specialty_name": "OB/GYN",
+  "specialty_id": 3,
+  "facility_id": 72,
+  "report_type": "E&M",
+  "chart_record_id": "UVA26-62849",
+  "claim_id": "UVA26-62849",
+  "row_id": 71425,
+  "coding_mode": "d2b_edited"
+}
+

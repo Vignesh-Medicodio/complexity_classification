@@ -1,0 +1,14 @@
+__pycache__/
+.venv/
+.env
+.cursor/
+terminals/
+
+# Local config with secrets
+openai_config.py
+
+# OS junk
+Thumbs.db
+.DS_Store
+
+

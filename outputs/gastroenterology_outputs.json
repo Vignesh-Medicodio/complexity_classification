@@ -1,0 +1,160 @@
+Chart 1:
+{
+  "rationale": "The chart presents a complex clinical scenario with significant diagnostic uncertainty and risk factors that impact coding. The presence of a pancreatic mass with potential neoplastic change introduces ambiguity in diagnosis and necessitates further testing (MRCP, CA-19-9) to clarify the condition. The patient's weight loss and abnormal findings on imaging require careful evaluation and synthesis of multiple data points. Additionally, the patient's refusal of biopsy, chemotherapy, or radiation due to family influence adds complexity to management decisions. These factors indicate a need for risk-based decision making and conditional management paths, which elevate the coding complexity.",
+  "confidence_score": 95,
+  "complexity": "Complex",
+  "specialty": "gastroenterology",
+  "specialty_name": "Gastroenterology",
+  "specialty_id": 13,
+  "facility_id": 5,
+  "report_type": "E&M",
+  "chart_record_id": 149295,
+  "claim_id": 149295,
+  "row_id": 71055,
+  "coding_mode": "d2b"
+}
+
+Chart 2:
+{
+  "rationale": "The chart presents multiple interacting diagnoses, including IDA, CAD, and a history of NSTEMI, which complicate the clinical picture. The presence of vasovagal syncope, chest pain, and dyspnea on exertion introduces diagnostic uncertainty that affects management decisions. The patient's history of colonic polyps and family history of colon cancer further complicate the evaluation, as does the need to avoid sedated procedures due to cardiac concerns. The plan involves conditional follow-up with cardiology and potential ER visits, indicating risk-based decision-making. These factors require significant clinical judgment and coding interpretation, elevating the complexity.",
+  "confidence_score": 90,
+  "complexity": "Complex",
+  "specialty": "gastroenterology",
+  "specialty_name": "Gastroenterology",
+  "specialty_id": 13,
+  "facility_id": 5,
+  "report_type": "E&M",
+  "chart_record_id": 149665,
+  "claim_id": 149665,
+  "row_id": 70469,
+  "coding_mode": "d2b"
+}
+
+Chart 3:
+{
+  "rationale": "The chart presents multiple interacting diagnoses, including epigastric pain, bloating, elevated LFTs, Giardia, loss of appetite, and thrombocytopenia. There is significant diagnostic uncertainty, particularly regarding the potential for autoimmune hepatitis versus drug-induced liver injury (DILI), and the possibility of median arcuate ligament syndrome (MALS) due to celiac trunk stenosis. The management plan involves watchful waiting and further evaluation, indicating a conditional and risk-based approach. These factors necessitate a high level of clinical judgment and coding interpretation, as the primary diagnosis is unclear and affects management decisions. The complexity is further increased by the need to reconcile data and consider multiple potential diagnoses.",
+  "confidence_score": 90,
+  "complexity": "Complex",
+  "specialty": "gastroenterology",
+  "specialty_name": "Gastroenterology",
+  "specialty_id": 13,
+  "facility_id": 5,
+  "report_type": "E&M",
+  "chart_record_id": 148699,
+  "claim_id": 148699,
+  "row_id": 70732,
+  "coding_mode": "d2b"
+}
+
+Chart 4:
+{
+  "rationale": "The chart involves a patient with Crohn's disease of both the small and large intestine, presenting with significant clinical history including recent hospitalization for GI bleeding, anemia, and a history of bowel resection. The management plan includes endoscopic procedures (EGD and colonoscopy) to determine the source of bleeding, indicating diagnostic uncertainty and the need for further investigation. The patient's treatment history with multiple biologics and the transition to Skyrizi due to poor control adds complexity. The presence of anemia and the need for iron infusions are relevant comorbidities that affect evaluation and treatment. The plan is not linear, as it involves conditional paths based on endoscopic findings. These factors indicate a need for significant clinical judgment and coding interpretation, classifying the encounter as Complex.",
+  "confidence_score": 90,
+  "complexity": "Complex",
+  "specialty": "gastroenterology",
+  "specialty_name": "Gastroenterology",
+  "specialty_id": 13,
+  "facility_id": 5,
+  "report_type": "E&M",
+  "chart_record_id": 149677,
+  "claim_id": 149677,
+  "row_id": 70472,
+  "coding_mode": "d2b"
+}
+
+Chart 5:
+{
+  "rationale": "The encounter involves a follow-up for constipation, hemorrhoids, and diverticulosis, with a clear and established diagnosis. The management plan is routine and guideline-driven, involving weight management, dietary counseling, and continuation of current medications. There is no diagnostic uncertainty or comorbidities that alter the evaluation or treatment. The data review is minimal and confirmatory, and the plan is linear with no conditional paths. The coding does not require inference, as the conditions are commonly coded and straightforward. Therefore, the encounter meets the criteria for a Simple classification.",
+  "confidence_score": 95,
+  "complexity": "Simple",
+  "specialty": "gastroenterology",
+  "specialty_name": "Gastroenterology",
+  "specialty_id": 13,
+  "facility_id": 5,
+  "report_type": "E&M",
+  "chart_record_id": 127700,
+  "claim_id": 127700,
+  "row_id": 70453,
+  "coding_mode": "d2b"
+}
+
+Chart 6:
+{
+  "rationale": "The chart involves multiple interacting diagnoses, including acute post hemorrhagic anemia, reflux esophagitis, and blood in stool, which require careful consideration for accurate coding. The presence of low ferritin and the long-term use of NSAIDs further complicate the clinical picture. The plan includes both an EGD and a colonoscopy, indicating a need for diagnostic testing driven by uncertainty about the source of bleeding. The management plan is not linear and involves conditional paths, such as the need for repeat endoscopy and colonoscopy. These factors indicate a high level of clinical judgment and diagnostic uncertainty, which materially affects accurate E/M coding.",
+  "confidence_score": 90,
+  "complexity": "Complex",
+  "specialty": "gastroenterology",
+  "specialty_name": "Gastroenterology",
+  "specialty_id": 13,
+  "facility_id": 5,
+  "report_type": "E&M",
+  "chart_record_id": 149647,
+  "claim_id": 149647,
+  "row_id": 70464,
+  "coding_mode": "d2b"
+}
+
+Chart 7:
+{
+  "rationale": "The chart presents multiple symptoms and potential diagnoses, including a significant unintentional weight loss, diarrhea, and mucus in stools, which are not clearly attributed to a single established diagnosis. The presence of multiple symptoms such as fatigue, abdominal bloating, and a family history of colonic polyps introduces diagnostic uncertainty. The plan involves extensive stool testing and blood work, indicating a need for further investigation to clarify the diagnosis. The complexity is increased by the need to differentiate between possible gastrointestinal conditions, such as IBS, infections, or other underlying issues. The management plan is not straightforward and involves conditional paths based on test results, which requires interpretation and synthesis of multiple data points. Therefore, the coding effort involves resolving diagnostic ambiguity and interpreting complex clinical data.",
+  "confidence_score": 85,
+  "complexity": "Complex",
+  "specialty": "gastroenterology",
+  "specialty_name": "Gastroenterology",
+  "specialty_id": 13,
+  "facility_id": 5,
+  "report_type": "E&M",
+  "chart_record_id": 137639,
+  "claim_id": 137639,
+  "row_id": 70475,
+  "coding_mode": "d2b"
+}
+
+Chart 8:
+{
+  "rationale": "The chart presents a case of abdominal pain, constipation, and increased BMI. The primary diagnosis is not entirely clear, as there is a suspicion of a hernia, and a pelvic ultrasound is scheduled. The patient's symptoms and management involve some diagnostic uncertainty, particularly regarding the potential hernia and the change in medication from Amitiza to Linzess. The presence of multiple medications and allergies also adds complexity to the management plan. While the conditions like constipation and increased BMI are common in gastroenterology, the potential hernia and the need for further diagnostic testing introduce a level of uncertainty that affects coding. The management plan is not entirely linear due to the need for a follow-up with a stool diary and the potential impact of the ultrasound results. These factors exceed the criteria for a Simple classification but do not reach the level of complexity involving multiple interacting diagnoses or significant risk-based decision-making. Therefore, the case is best classified as Medium complexity.",
+  "confidence_score": 85,
+  "complexity": "Medium",
+  "specialty": "gastroenterology",
+  "specialty_name": "Gastroenterology",
+  "specialty_id": 13,
+  "facility_id": 5,
+  "report_type": "E&M",
+  "chart_record_id": 148277,
+  "claim_id": 148277,
+  "row_id": 70733,
+  "coding_mode": "d2b"
+}
+
+Chart 9:
+{
+  "rationale": "The encounter involves a clear diagnosis of symptomatic gallstones with a straightforward management plan including dietary management, medication for nausea, and a surgical referral. There is no diagnostic uncertainty affecting code choice, and the comorbidities such as increased BMI do not alter the evaluation or treatment significantly. The plan is linear and guideline-driven, with no conditional paths or complex decision-making required. Therefore, the coding effort is straightforward with minimal inference burden.",
+  "confidence_score": 95,
+  "complexity": "Simple",
+  "specialty": "gastroenterology",
+  "specialty_name": "Gastroenterology",
+  "specialty_id": 13,
+  "facility_id": 5,
+  "report_type": "E&M",
+  "chart_record_id": 144580,
+  "claim_id": 144580,
+  "row_id": 70459,
+  "coding_mode": "d2b"
+}
+
+Chart 10:
+{
+  "rationale": "The encounter involves a patient with diarrhea, loss of appetite, weight loss, dizziness, and weakness, primarily attributed to the use of Linzess. The management plan involves reducing the Linzess dosage, which is a straightforward adjustment. However, the presence of multiple symptoms and comorbidities such as hypothyroidism and COPD, along with the recent medication changes, introduces some complexity. The dizziness and weakness are linked to a new COPD medication, which the patient has stopped, indicating some level of diagnostic uncertainty and risk management. The coding requires interpretation of these symptoms and their relation to the medications and comorbidities, but there is no significant data reconciliation or multi-system interaction. Therefore, the complexity exceeds Simple but does not reach the level of Complex.",
+  "confidence_score": 75,
+  "complexity": "Medium",
+  "specialty": "gastroenterology",
+  "specialty_name": "Gastroenterology",
+  "specialty_id": 13,
+  "facility_id": 5,
+  "report_type": "E&M",
+  "chart_record_id": 126396,
+  "claim_id": 126396,
+  "row_id": 70728,
+  "coding_mode": "d2b"
+}
+

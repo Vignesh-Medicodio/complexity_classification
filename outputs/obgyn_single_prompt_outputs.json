@@ -1,0 +1,499 @@
+Chart 1:
+{
+  "rationale": "The patient chart involves a routine gynecological examination with preventive and screening Z-codes (Z01.419 and Z13.31) and a low-risk depression screening. There are no invasive procedures or complex modifiers involved. The documentation is complete and internally consistent, with no reliance on coder inference. The clinical context involves a single provider with no specialist coordination or unresolved clinical conditions. The diagnoses are clearly documented, non-overlapping, and unambiguous, with no diagnostic uncertainty or pending evaluations. The procedures are routine and clearly documented as performed. The visit is purely routine and preventive, with no unresolved or evolving clinical conditions.",
+  "confidence_score": 0.95,
+  "complexity": "Simple",
+  "predicted_code_alignment": "supported",
+  "specialty": "obgyn",
+  "specialty_name": "OB/GYN",
+  "specialty_id": 3,
+  "facility_id": 72,
+  "report_type": "E&M",
+  "chart_record_id": "UVA26-62836",
+  "claim_id": "UVA26-62836",
+  "row_id": 71427,
+  "coding_mode": "d2b_edited"
+}
+
+Chart 2:
+{
+  "rationale": "The patient chart involves multiple clinically active diagnoses, including a history of gestational hypertension and the need for medication management with Labetalol. There is also a preventive gynecological examination and depression screening. The documentation includes a mix of preventive and problem-oriented evaluations, with the patient self-managing her hypertension and requesting a medication refill. The complexity is increased by the need for ongoing management of hypertension, the coordination with cardiology, and the presence of multiple diagnoses that require separate assessments. The documentation is comprehensive but requires professional judgment to interpret the management of hypertension and its implications for coding. The presence of a prescription drug continuation and the need for long-term management of hypertension further contribute to the complexity.",
+  "confidence_score": "High",
+  "complexity": "Complex",
+  "predicted_code_alignment": "supported",
+  "specialty": "obgyn",
+  "specialty_name": "OB/GYN",
+  "specialty_id": 3,
+  "facility_id": 72,
+  "report_type": "E&M",
+  "chart_record_id": "UVA26-63423",
+  "claim_id": "UVA26-63423",
+  "row_id": 71416,
+  "coding_mode": "d2b_edited"
+}
+
+Chart 3:
+{
+  "rationale": "The patient chart includes four clinically active diagnoses: contraceptive education, vaginal discharge, encounter for gynecological examination, and depression screening. The diagnoses are clearly documented and non-overlapping, with no diagnostic uncertainty. However, the presence of multiple diagnoses and the need for professional judgment in coding elevate the complexity. The procedures are routine and preventive, with no complex modifiers or ambiguity. The documentation is mostly complete but requires some interpretation. The clinical context involves a single provider with no specialist coordination, and the visit is primarily preventive. Given these factors, the chart does not meet the criteria for 'simple' due to the number of diagnoses and the need for professional judgment, but it does not reach 'complex' as there is no diagnostic uncertainty or unresolved conditions.",
+  "confidence_score": 0.85,
+  "complexity": "Medium",
+  "predicted_code_alignment": "supported",
+  "specialty": "obgyn",
+  "specialty_name": "OB/GYN",
+  "specialty_id": 3,
+  "facility_id": 72,
+  "report_type": "E&M",
+  "chart_record_id": "UVA26-63607",
+  "claim_id": "UVA26-63607",
+  "row_id": 71411,
+  "coding_mode": "d2b_edited"
+}
+
+Chart 4:
+{
+  "rationale": "The patient chart involves a routine annual postmenopausal exam with preventive and screening Z-codes. There are two clinically active diagnoses: heterogeneously dense breast composition and acquired absence of both cervix and uterus. The procedures are limited to routine screenings, such as mammography, with no complex modifiers or ambiguity in documentation. The documentation is complete and internally consistent, with no reliance on coder inference. The clinical context involves a single provider with no specialist coordination or unresolved clinical conditions. Therefore, the chart meets all conditions for a 'simple' classification.",
+  "confidence_score": 0.95,
+  "complexity": "Simple",
+  "predicted_code_alignment": "supported",
+  "specialty": "obgyn",
+  "specialty_name": "OB/GYN",
+  "specialty_id": 3,
+  "facility_id": 71,
+  "report_type": "E&M",
+  "chart_record_id": "UVA26-62966",
+  "claim_id": "UVA26-62966",
+  "row_id": 71441,
+  "coding_mode": "d2b_edited"
+}
+
+Chart 5:
+{
+  "specialty": "obgyn",
+  "specialty_name": "OB/GYN",
+  "specialty_id": 3,
+  "facility_id": 72,
+  "report_type": "E&M",
+  "chart_record_id": "UVA26-62849",
+  "claim_id": "UVA26-62849",
+  "row_id": 71425,
+  "coding_mode": "d2b_edited",
+  "complexity": "Simple"
+}
+
+Chart 6:
+{
+  "rationale": "The patient chart involves a vulvar biopsy procedure due to a lesion, with a history of vulvar dystrophy. The documentation includes a single procedure (vulvar biopsy) and a primary diagnosis of vulvar dystrophy (N90.4). The procedure is clearly documented as performed, and there is no ambiguity in the diagnosis. However, the presence of a biopsy and the need for pathology review indicate a level of diagnostic uncertainty and potential for further diagnostic workup. The chart also includes a history of multiple medications and allergies, which adds complexity to the medical decision-making process. The documentation is complete but involves some complexity due to the need for pathology review and the management of the patient's condition with topical clobetasol. The presence of a single provider interaction and no specialist coordination simplifies the context, but the diagnostic uncertainty and potential for further workup elevate the complexity.",
+  "confidence_score": "High",
+  "complexity": "Complex",
+  "predicted_code_alignment": "supported",
+  "specialty": "obgyn",
+  "specialty_name": "OB/GYN",
+  "specialty_id": 3,
+  "facility_id": 71,
+  "report_type": "E&M",
+  "chart_record_id": "UVA26-62364",
+  "claim_id": "UVA26-62364",
+  "row_id": 71447,
+  "coding_mode": "d2b_edited"
+}
+
+Chart 7:
+{
+  "rationale": "The patient chart involves two clinically active diagnoses: hormone replacement therapy (HRT) management and elevated vitamin B12 levels. The HRT management involves diagnostic uncertainty due to the allergic reaction to the E patch, requiring a change in medication to oral estradiol. This indicates unresolved etiology and ongoing management. The elevated vitamin B12 level requires coordination with a neurologist, adding complexity. The documentation includes prescription drug initiation and adjustment, which involves moderate clinical risk. The chart also includes preventive care and follow-up planning for unresolved conditions, such as the potential recurrence of the rash with oral estradiol. These factors contribute to a complex classification.",
+  "confidence_score": "High",
+  "complexity": "Complex",
+  "predicted_code_alignment": "supported",
+  "specialty": "obgyn",
+  "specialty_name": "OB/GYN",
+  "specialty_id": 3,
+  "facility_id": 71,
+  "report_type": "E&M",
+  "chart_record_id": "UVA26-62834",
+  "claim_id": "UVA26-62834",
+  "row_id": 71443,
+  "coding_mode": "d2b_edited"
+}
+
+Chart 8:
+{
+  "specialty": "obgyn",
+  "specialty_name": "OB/GYN",
+  "specialty_id": 3,
+  "facility_id": 71,
+  "report_type": "E&M",
+  "chart_record_id": "UVA26-63664",
+  "claim_id": "UVA26-63664",
+  "row_id": 71433,
+  "coding_mode": "d2b_edited",
+  "complexity": "Simple"
+}
+
+Chart 9:
+{
+  "specialty": "obgyn",
+  "specialty_name": "OB/GYN",
+  "specialty_id": 3,
+  "facility_id": 71,
+  "report_type": "E&M",
+  "chart_record_id": "UVA26-61607",
+  "claim_id": "UVA26-61607",
+  "row_id": 71101,
+  "coding_mode": "d2b_edited",
+  "complexity": "Simple"
+}
+
+Chart 10:
+{
+  "specialty": "obgyn",
+  "specialty_name": "OB/GYN",
+  "specialty_id": 3,
+  "facility_id": 81,
+  "report_type": "E&M",
+  "chart_record_id": "UVA26-61571",
+  "claim_id": "UVA26-61571",
+  "row_id": 71142,
+  "coding_mode": "d2b_edited",
+  "complexity": "Simple"
+}
+
+Chart 11:
+{
+  "specialty": "obgyn",
+  "specialty_name": "OB/GYN",
+  "specialty_id": 3,
+  "facility_id": 74,
+  "report_type": "E&M",
+  "chart_record_id": "UVA26-56061",
+  "claim_id": "UVA26-56061",
+  "row_id": 70870,
+  "coding_mode": "d2b_edited",
+  "complexity": "Simple"
+}
+
+Chart 12:
+{
+  "specialty": "obgyn",
+  "specialty_name": "OB/GYN",
+  "specialty_id": 3,
+  "facility_id": 73,
+  "report_type": "E&M",
+  "chart_record_id": "UVA26-56455",
+  "claim_id": "UVA26-56455",
+  "row_id": 70859,
+  "coding_mode": "d2b_edited",
+  "complexity": "Simple"
+}
+
+Chart 13:
+{
+  "rationale": "The patient chart involves multiple clinically active diagnoses, including an enlarged uterus, nabothian cyst, and postcoital bleeding, with diagnostic uncertainty regarding the etiology of the enlarged uterus and postcoital bleeding. There is a plan for further diagnostic workup with a transvaginal ultrasound (TVUS) to evaluate the structural cause of the enlarged uterus. The documentation indicates moderate risk due to the unknown etiology of the enlarged uterus, and there is a brief discussion of potential treatment options for fibroids. The presence of multiple related symptoms without a single definitive primary diagnosis, combined with the planned imaging and diagnostic workup, increases the complexity. Additionally, the documentation requires some interpretation and inference to resolve diagnosis priority and linkage, which further contributes to the complexity.",
+  "confidence_score": "High",
+  "complexity": "Complex",
+  "predicted_code_alignment": "partially_supported",
+  "specialty": "obgyn",
+  "specialty_name": "OB/GYN",
+  "specialty_id": 3,
+  "facility_id": 73,
+  "report_type": "E&M",
+  "chart_record_id": "UVA26-56776",
+  "claim_id": "UVA26-56776",
+  "row_id": 70857,
+  "coding_mode": "d2b_edited"
+}
+
+Chart 14:
+{
+  "rationale": "The patient chart involves two clinically active diagnoses: 'encounter for pregnancy test, result positive' and 'vaginal discharge'. The primary diagnosis is clearly documented as 'encounter for pregnancy test, result positive'. There is no diagnostic uncertainty or differential discussion. The procedures include a pregnancy test and a screening for infections, which are clearly documented as ordered. The documentation is complete and internally consistent, with no reliance on coder inference. The clinical context involves a single provider with no specialist coordination, and the visit is routine for pregnancy confirmation. The predicted ICD code Z32.01 is supported by the documentation. There are no complex conditions or management decisions involved.",
+  "confidence_score": "High",
+  "complexity": "Simple",
+  "predicted_code_alignment": "supported",
+  "specialty": "obgyn",
+  "specialty_name": "OB/GYN",
+  "specialty_id": 3,
+  "facility_id": 73,
+  "report_type": "E&M",
+  "chart_record_id": "UVA26-56481",
+  "claim_id": "UVA26-56481",
+  "row_id": 70858,
+  "coding_mode": "d2b_edited"
+}
+
+Chart 15:
+{
+  "rationale": "The patient chart involves a routine annual gynecological exam with preventive screenings, including a pap smear and depression screening. There are two Z-codes used for preventive care, which do not count towards the diagnosis total. The documentation is complete and straightforward, with no diagnostic uncertainty or complex procedures. There is a single provider interaction, and the visit is purely routine and preventive in nature.",
+  "confidence_score": 0.95,
+  "complexity": "Simple",
+  "predicted_code_alignment": "supported",
+  "specialty": "obgyn",
+  "specialty_name": "OB/GYN",
+  "specialty_id": 3,
+  "facility_id": 72,
+  "report_type": "E&M",
+  "chart_record_id": "UVA26-56499",
+  "claim_id": "UVA26-56499",
+  "row_id": 70875,
+  "coding_mode": "d2b_edited"
+}
+
+Chart 16:
+{
+  "specialty": "obgyn",
+  "specialty_name": "OB/GYN",
+  "specialty_id": 3,
+  "facility_id": 71,
+  "report_type": "E&M",
+  "chart_record_id": "UVA26-56697",
+  "claim_id": "UVA26-56697",
+  "row_id": 70838,
+  "coding_mode": "d2b_edited",
+  "complexity": "Simple"
+}
+
+Chart 17:
+{
+  "specialty": "obgyn",
+  "specialty_name": "OB/GYN",
+  "specialty_id": 3,
+  "facility_id": 81,
+  "report_type": "E&M",
+  "chart_record_id": "UVA26-50070",
+  "claim_id": "UVA26-50070",
+  "row_id": 70715,
+  "coding_mode": "d2b_edited",
+  "complexity": "Simple"
+}
+
+Chart 18:
+{
+  "rationale": "The patient chart involves multiple clinically active diagnoses, including vaginal discharge and possible exposure to STIs, which are not fully resolved within the encounter. There is diagnostic uncertainty regarding the exposure to STIs, as further testing is required. The procedures involve multiple lab tests for STIs, which require interpretation and are not straightforward. The documentation has some repetition and lacks clarity in certain areas, such as the chief complaint being repeated and the absence of a clear primary diagnosis. The clinical context involves potential co-morbidities like POTS and asthma, which could influence coding. The management includes hormonal therapy with Depo Provera, indicating ongoing medication management. These factors contribute to a higher complexity in coding.",
+  "confidence_score": "High",
+  "complexity": "Complex",
+  "predicted_code_alignment": "partially_supported",
+  "specialty": "obgyn",
+  "specialty_name": "OB/GYN",
+  "specialty_id": 3,
+  "facility_id": 81,
+  "report_type": "E&M",
+  "chart_record_id": "UVA26-50461",
+  "claim_id": "UVA26-50461",
+  "row_id": 70713,
+  "coding_mode": "d2b_edited"
+}
+
+Chart 19:
+{
+  "rationale": "The patient chart involves a routine annual gynecological exam with preventive and screening Z-codes (Z01.419, Z13.31, Z30.46) and no clinically active diagnoses beyond these. The documentation is complete and internally consistent, with no diagnostic uncertainty or complex procedures. The encounter is managed by a single provider without specialist coordination, and there are no unresolved or evolving clinical conditions. The presence of a chronic condition (UC in remission) does not influence the coding complexity as it is stable and not the focus of the visit.",
+  "confidence_score": 0.95,
+  "complexity": "Simple",
+  "predicted_code_alignment": "supported",
+  "specialty": "obgyn",
+  "specialty_name": "OB/GYN",
+  "specialty_id": 3,
+  "facility_id": 71,
+  "report_type": "E&M",
+  "chart_record_id": "UVA26-50641",
+  "claim_id": "UVA26-50641",
+  "row_id": 70662,
+  "coding_mode": "d2b_edited"
+}
+
+Chart 20:
+{
+  "rationale": "The patient chart includes four clinically active diagnoses: traumatic injury of skeletal muscle, adult attention deficit hyperactivity disorder, persistent insomnia, and moderate persistent asthma. There is no explicit primary diagnosis stated, and the documentation includes prescription drug management for multiple conditions, indicating a moderate level of clinical risk. The documentation is somewhat ambiguous, requiring professional judgment to interpret the linkage between diagnoses and treatments. Additionally, there is a referral to a breast surgeon, suggesting specialist involvement. These factors align with the 'medium' complexity classification.",
+  "confidence_score": 0.85,
+  "complexity": "Medium",
+  "predicted_code_alignment": "partially_supported",
+  "specialty": "obgyn",
+  "specialty_name": "OB/GYN",
+  "specialty_id": 3,
+  "facility_id": 81,
+  "report_type": "E&M",
+  "chart_record_id": "UVA26-49841",
+  "claim_id": "UVA26-49841",
+  "row_id": 70719,
+  "coding_mode": "d2b_edited"
+}
+
+Chart 21:
+{
+  "rationale": "The patient chart involves multiple active diagnoses related to hormone replacement therapy, breakthrough bleeding, and progesterone malabsorption. There is diagnostic uncertainty regarding the patient's absorption of oral progesterone and the impact of previously used weight loss medication. The management plan includes prescription drug adjustments and a discussion of hormone therapy options, indicating moderate clinical risk. The documentation requires interpretation and professional judgment due to the complexity of the patient's condition and treatment options. Additionally, there is a need for follow-up planning to monitor bleeding and hormone levels.",
+  "confidence_score": "High",
+  "complexity": "Complex",
+  "predicted_code_alignment": "partially_supported",
+  "specialty": "obgyn",
+  "specialty_name": "OB/GYN",
+  "specialty_id": 3,
+  "facility_id": 73,
+  "report_type": "E&M",
+  "chart_record_id": "UVA26-50391",
+  "claim_id": "UVA26-50391",
+  "row_id": 70655,
+  "coding_mode": "d2b_edited"
+}
+
+Chart 22:
+{
+  "rationale": "The patient chart involves multiple clinically active diagnoses, including atypical glandular cells of undetermined significance, vaginal discharge, and the presence of an intrauterine device. There is diagnostic uncertainty with pending lab results for the vaginal discharge. The procedure performed is an endometrial biopsy, which is invasive and requires specific documentation. The documentation includes multiple diagnoses and procedures, with some ambiguity in the linkage between diagnoses and procedures. The management involves monitoring and potential treatment based on pending lab results, indicating a moderate level of clinical risk. The documentation requires professional judgment to interpret the coding, and there is a need for coder inference to resolve diagnosis priority and linkage.",
+  "confidence_score": 0.85,
+  "complexity": "Complex",
+  "predicted_code_alignment": "partially_supported",
+  "specialty": "obgyn",
+  "specialty_name": "OB/GYN",
+  "specialty_id": 3,
+  "facility_id": 73,
+  "report_type": "E&M",
+  "chart_record_id": "UVA26-50210",
+  "claim_id": "UVA26-50210",
+  "row_id": 70657,
+  "coding_mode": "d2b_edited"
+}
+
+Chart 23:
+{
+  "rationale": "The patient chart involves multiple clinically active diagnoses, including reduced libido, menopausal symptoms, history of thyroid cancer, and mitral valve prolapse. There is a discussion of hormone therapy management, including the potential initiation of testosterone cream, which involves a risk-benefit analysis and shared decision-making. The documentation includes a combination of symptoms and conditions, and there is a need for professional judgment in coding due to the complexity of hormone therapy management and the presence of co-morbidities. The chart also includes a history of thyroid cancer and heart disease, which adds to the complexity. The documentation is largely complete but requires interpretation, particularly regarding the management of menopausal symptoms and hormone therapy. The presence of multiple diagnoses, the complexity of hormone management, and the need for shared decision-making elevate the complexity of the chart.",
+  "confidence_score": "High",
+  "complexity": "Complex",
+  "predicted_code_alignment": "supported",
+  "specialty": "obgyn",
+  "specialty_name": "OB/GYN",
+  "specialty_id": 3,
+  "facility_id": 73,
+  "report_type": "E&M",
+  "chart_record_id": "UVA26-50617",
+  "claim_id": "UVA26-50617",
+  "row_id": 70654,
+  "coding_mode": "d2b_edited"
+}
+
+Chart 24:
+{
+  "specialty": "obgyn",
+  "specialty_name": "OB/GYN",
+  "specialty_id": 3,
+  "facility_id": 81,
+  "report_type": "E&M",
+  "chart_record_id": "UVA26-50042",
+  "claim_id": "UVA26-50042",
+  "row_id": 70716,
+  "coding_mode": "d2b_edited",
+  "complexity": "Simple"
+}
+
+Chart 25:
+{
+  "specialty": "obgyn",
+  "specialty_name": "OB/GYN",
+  "specialty_id": 3,
+  "facility_id": 72,
+  "report_type": "E&M",
+  "chart_record_id": "UVA26-46993",
+  "claim_id": "UVA26-46993",
+  "row_id": 70341,
+  "coding_mode": "d2b_edited",
+  "complexity": "Simple"
+}
+
+Chart 26:
+{
+  "specialty": "obgyn",
+  "specialty_name": "OB/GYN",
+  "specialty_id": 3,
+  "facility_id": 71,
+  "report_type": "E&M",
+  "chart_record_id": "UVA26-47408",
+  "claim_id": "UVA26-47408",
+  "row_id": 70357,
+  "coding_mode": "d2b_edited",
+  "complexity": "Simple"
+}
+
+Chart 27:
+{
+  "rationale": "The patient chart involves two clinically active diagnoses: vaginal discharge and the presence of an IUD. The documentation includes diagnostic uncertainty regarding the cause of the discharge, with a suspicion of bacterial vaginosis and yeast infection. There is a discussion of alternative contraceptive options, which involves shared decision-making. The management includes prescription medications (fluconazole and metronidazole) and a detailed discussion of contraceptive options, indicating a moderate level of clinical risk and decision-making. The documentation is complete but requires some interpretation to link diagnoses and management decisions. The presence of diagnostic uncertainty and the need for shared decision-making elevate the complexity.",
+  "confidence_score": "High",
+  "complexity": "Complex",
+  "predicted_code_alignment": "partially_supported",
+  "specialty": "obgyn",
+  "specialty_name": "OB/GYN",
+  "specialty_id": 3,
+  "facility_id": 73,
+  "report_type": "E&M",
+  "chart_record_id": "UVA26-47505",
+  "claim_id": "UVA26-47505",
+  "row_id": 70301,
+  "coding_mode": "d2b_edited"
+}
+
+Chart 28:
+{
+  "specialty": "obgyn",
+  "specialty_name": "OB/GYN",
+  "specialty_id": 3,
+  "facility_id": 71,
+  "report_type": "E&M",
+  "chart_record_id": "UVA26-47352",
+  "claim_id": "UVA26-47352",
+  "row_id": 70359,
+  "coding_mode": "d2b_edited",
+  "complexity": "Simple"
+}
+
+Chart 29:
+{
+  "specialty": "obgyn",
+  "specialty_name": "OB/GYN",
+  "specialty_id": 3,
+  "facility_id": 73,
+  "report_type": "E&M",
+  "chart_record_id": "UVA26-47436",
+  "claim_id": "UVA26-47436",
+  "row_id": 70303,
+  "coding_mode": "d2b_edited",
+  "complexity": "Simple"
+}
+
+Chart 30:
+{
+  "specialty": "obgyn",
+  "specialty_name": "OB/GYN",
+  "specialty_id": 3,
+  "facility_id": 73,
+  "report_type": "E&M",
+  "chart_record_id": "UVA26-47508",
+  "claim_id": "UVA26-47508",
+  "row_id": 70300,
+  "coding_mode": "d2b_edited",
+  "complexity": "Simple"
+}
+
+Chart 31:
+{
+  "rationale": "The patient chart involves a routine annual exam with preventive and screening Z-codes (Z01.419, Z13.31) and a diagnosis of perimenopause (N95.1). There are no invasive procedures or complex modifiers involved. The documentation is complete and internally consistent, with no reliance on coder inference. The clinical context involves a single provider with no specialist coordination or unresolved clinical conditions. The diagnoses are clearly documented, non-overlapping, and unambiguous, with no diagnostic uncertainty or pending evaluations. The procedures are non-invasive and routine, with clear documentation of what was performed or ordered. The visit is purely routine and preventive, with no complex management decisions or unresolved conditions.",
+  "confidence_score": "High",
+  "complexity": "Simple",
+  "predicted_code_alignment": "supported",
+  "specialty": "obgyn",
+  "specialty_name": "OB/GYN",
+  "specialty_id": 3,
+  "facility_id": 72,
+  "report_type": "E&M",
+  "chart_record_id": "UVA26-46772",
+  "claim_id": "UVA26-46772",
+  "row_id": 70349,
+  "coding_mode": "d2b_edited"
+}
+
+Chart 32:
+{
+  "specialty": "obgyn",
+  "specialty_name": "OB/GYN",
+  "specialty_id": 3,
+  "facility_id": 71,
+  "report_type": "E&M",
+  "chart_record_id": "UVA26-46956",
+  "claim_id": "UVA26-46956",
+  "row_id": 70368,
+  "coding_mode": "d2b_edited",
+  "complexity": "Simple"
+}
+

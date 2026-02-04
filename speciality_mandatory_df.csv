@@ -1,0 +1,256 @@
+speciality_id,speciality_name,code_type,field_id,field_name,report_type,report_type_id
+1,Master Speciality,ENM_CPT,1,calculated_age,E&M,3
+1,Master Speciality,ENM_CPT,19,type_of_service_id,E&M,3
+1,Master Speciality,ENM_CPT,20,type_of_visit_id,E&M,3
+1,Master Speciality,ENM_CPT,12,place_of_service_code_id,E&M,3
+3,Podiatry,CPT,5,description_of_procedure,Operative,2
+3,Podiatry,CPT,13,plan,E&M,3
+3,Podiatry,CPT,8,insurance_categories,E&M,3
+3,Podiatry,CPT,27,history_of_illness,E&M,3
+3,Podiatry,CPT,7,history,E&M,3
+3,Podiatry,CPT,3,assessment,E&M,3
+3,Podiatry,CPT,13,plan,E&M,3
+3,Podiatry,HCPCS,13,plan,E&M,3
+3,Podiatry,ICD,17,pre_op_diagnosis,Operative,2
+3,Podiatry,ICD,3,assessment,E&M,3
+3,Podiatry,ICD,25,vital_signs,E&M,3
+3,Podiatry,ICD,6,diagnosis,E&M,3
+3,Podiatry,MOD,5,description_of_procedure,Operative,2
+3,Podiatry,MOD,17,pre_op_diagnosis,Operative,2
+3,Podiatry,MOD,13,plan,E&M,3
+4,Anesthesia,CPT,5,description_of_procedure,Operative,2
+4,Anesthesia,CPT,10,operative_procedure,Operative,2
+4,Anesthesia,CPT,1,calculated_age,Operative,2
+4,Anesthesia,CPT,2,patient_gender,Operative,2
+4,Anesthesia,ICD,17,pre_op_diagnosis,Operative,2
+4,Anesthesia,MOD,5,description_of_procedure,Operative,2
+4,Anesthesia,MOD,14,plan_and_prognosis,Operative,2
+5,Internal Medicine,CPT,24,procedure,E&M,3
+5,Internal Medicine,CPT,17,pre_op_diagnosis,Operative,2
+5,Internal Medicine,ENM_MO,3,assessment,E&M,3
+5,Internal Medicine,ENM_MO,24,procedure,E&M,3
+5,Internal Medicine,HCPCS,17,pre_op_diagnosis,Operative,2
+5,Internal Medicine,ICD,3,assessment,E&M,3
+5,Internal Medicine,ICD,25,vital_signs,E&M,3
+5,Internal Medicine,ICD,17,pre_op_diagnosis,Operative,2
+5,Internal Medicine,ICD,27,history_of_illness,E&M,3
+5,Internal Medicine,MOD,17,pre_op_diagnosis,Operative,2
+5,Internal Medicine,MOD,17,pre_op_diagnosis,Operative,2
+6,Neurology,CPT,5,description_of_procedure,Operative,2
+6,Neurology,CPT,1,calculated_age,Operative,2
+6,Neurology,ICD,17,pre_op_diagnosis,Operative,2
+6,Neurology,MOD,5,description_of_procedure,Operative,2
+7,Otolaryngology,CPT,5,description_of_procedure,Operative,2
+7,Otolaryngology,CPT,1,calculated_age,Operative,2
+7,Otolaryngology,ICD,17,pre_op_diagnosis,Operative,2
+7,Otolaryngology,MOD,5,description_of_procedure,Operative,2
+7,Otolaryngology,MOD,16,post_op_diagnosis,Operative,2
+7,Otolaryngology,MOD,14,plan_and_prognosis,Operative,2
+8,Thoracic Cardio Vascular Surgery,CPT,5,description_of_procedure,Operative,2
+8,Thoracic Cardio Vascular Surgery,CPT,10,operative_procedure,Operative,2
+8,Thoracic Cardio Vascular Surgery,CPT,1,calculated_age,Operative,2
+8,Thoracic Cardio Vascular Surgery,CPT,2,patient_gender,Operative,2
+8,Thoracic Cardio Vascular Surgery,ICD,17,pre_op_diagnosis,Operative,2
+8,Thoracic Cardio Vascular Surgery,ICD,16,post_op_diagnosis,Operative,2
+8,Thoracic Cardio Vascular Surgery,MOD,5,description_of_procedure,Operative,2
+8,Thoracic Cardio Vascular Surgery,MOD,16,post_op_diagnosis,Operative,2
+8,Thoracic Cardio Vascular Surgery,MOD,14,plan_and_prognosis,Operative,2
+9,Urology,CPT,5,description_of_procedure,Operative,2
+9,Urology,CPT,1,calculated_age,Operative,2
+9,Urology,CPT,2,patient_gender,Operative,2
+9,Urology,ICD,17,pre_op_diagnosis,Operative,2
+9,Urology,MOD,14,plan_and_prognosis,Operative,2
+9,Urology,MOD,5,description_of_procedure,Operative,2
+9,Urology,MOD,17,pre_op_diagnosis,Operative,2
+10,Digestive System,CPT,5,description_of_procedure,Operative,2
+10,Digestive System,CPT,10,operative_procedure,Operative,2
+10,Digestive System,CPT,1,calculated_age,Operative,2
+10,Digestive System,CPT,2,patient_gender,Operative,2
+10,Digestive System,ICD,17,pre_op_diagnosis,Operative,2
+10,Digestive System,ICD,16,post_op_diagnosis,Operative,2
+10,Digestive System,ICD,15,post_of_impression,Operative,2
+10,Digestive System,MOD,9,insurance_companies,Operative,2
+10,Digestive System,MOD,5,description_of_procedure,Operative,2
+10,Digestive System,MOD,10,operative_procedure,Operative,2
+10,Digestive System,MOD,17,pre_op_diagnosis,Operative,2
+11,Evaluation And Management MDM,CPT,5,description_of_procedure,Operative,2
+11,Evaluation And Management MDM,CPT,1,calculated_age,Operative,2
+11,Evaluation And Management MDM,CPT,2,patient_gender,Operative,2
+11,Evaluation And Management MDM,ICD,17,pre_op_diagnosis,Operative,2
+11,Evaluation And Management MDM,MOD,5,description_of_procedure,Operative,2
+13,Gastroenterology,CPT,5,description_of_procedure,Operative,2
+13,Gastroenterology,CPT,10,operative_procedure,Operative,2
+13,Gastroenterology,CPT,1,calculated_age,Operative,2
+13,Gastroenterology,CPT,2,patient_gender,Operative,2
+13,Gastroenterology,CPT,22,clinical_impression,E&M,3
+13,Gastroenterology,CPT,13,plan,E&M,3
+13,Gastroenterology,ENM_MO,22,clinical_impression,E&M,3
+13,Gastroenterology,ENM_MO,13,plan,E&M,3
+13,Gastroenterology,ICD,17,pre_op_diagnosis,Operative,2
+13,Gastroenterology,ICD,22,clinical_impression,E&M,3
+13,Gastroenterology,ICD,5,description_of_procedure,Operative,2
+13,Gastroenterology,MOD,9,insurance_companies,Operative,2
+13,Gastroenterology,MOD,5,description_of_procedure,Operative,2
+13,Gastroenterology,MOD,10,operative_procedure,Operative,2
+13,Gastroenterology,MOD,17,pre_op_diagnosis,Operative,2
+14,Ophthalmology,CPT,17,pre_op_diagnosis,Operative,2
+14,Ophthalmology,CPT,16,post_op_diagnosis,Operative,2
+14,Ophthalmology,CPT,10,operative_procedure,Operative,2
+14,Ophthalmology,HCPCS,17,pre_op_diagnosis,Operative,2
+14,Ophthalmology,HCPCS,5,description_of_procedure,Operative,2
+14,Ophthalmology,ICD,17,pre_op_diagnosis,Operative,2
+14,Ophthalmology,ICD,16,post_op_diagnosis,Operative,2
+14,Ophthalmology,MOD,17,pre_op_diagnosis,Operative,2
+14,Ophthalmology,MOD,10,operative_procedure,Operative,2
+15,Pain Management,CPT,10,operative_procedure,Operative,2
+15,Pain Management,HCPCS,17,pre_op_diagnosis,Operative,2
+15,Pain Management,HCPCS,16,post_op_diagnosis,Operative,2
+15,Pain Management,HCPCS,5,description_of_procedure,Operative,2
+15,Pain Management,ICD,17,pre_op_diagnosis,Operative,2
+15,Pain Management,MOD,17,pre_op_diagnosis,Operative,2
+15,Pain Management,MOD,16,post_op_diagnosis,Operative,2
+15,Pain Management,MOD,5,description_of_procedure,Operative,2
+17,Cosmetic Plastic Surgery,CPT,5,description_of_procedure,Operative,2
+17,Cosmetic Plastic Surgery,CPT,10,operative_procedure,Operative,2
+17,Cosmetic Plastic Surgery,ICD,17,pre_op_diagnosis,Operative,2
+17,Cosmetic Plastic Surgery,MOD,5,description_of_procedure,Operative,2
+17,Cosmetic Plastic Surgery,MOD,14,plan_and_prognosis,Operative,2
+18,Gastro Intestine Colon Rectal Surgery,CPT,5,description_of_procedure,Operative,2
+18,Gastro Intestine Colon Rectal Surgery,CPT,10,operative_procedure,Operative,2
+18,Gastro Intestine Colon Rectal Surgery,CPT,1,calculated_age,Operative,2
+18,Gastro Intestine Colon Rectal Surgery,CPT,2,patient_gender,Operative,2
+18,Gastro Intestine Colon Rectal Surgery,ICD,17,pre_op_diagnosis,Operative,2
+18,Gastro Intestine Colon Rectal Surgery,ICD,16,post_op_diagnosis,Operative,2
+18,Gastro Intestine Colon Rectal Surgery,ICD,15,post_of_impression,Operative,2
+18,Gastro Intestine Colon Rectal Surgery,MOD,9,insurance_companies,Operative,2
+18,Gastro Intestine Colon Rectal Surgery,MOD,5,description_of_procedure,Operative,2
+18,Gastro Intestine Colon Rectal Surgery,MOD,10,operative_procedure,Operative,2
+18,Gastro Intestine Colon Rectal Surgery,MOD,17,pre_op_diagnosis,Operative,2
+19,General Surgery,CPT,5,description_of_procedure,Operative,2
+19,General Surgery,CPT,10,operative_procedure,Operative,2
+19,General Surgery,CPT,2,patient_gender,Operative,2
+19,General Surgery,ICD,17,pre_op_diagnosis,Operative,2
+19,General Surgery,ICD,16,post_op_diagnosis,Operative,2
+19,General Surgery,MOD,5,description_of_procedure,Operative,2
+19,General Surgery,MOD,16,post_op_diagnosis,Operative,2
+19,General Surgery,MOD,14,plan_and_prognosis,Operative,2
+20,Obgyn,CPT,5,description_of_procedure,Operative,2
+20,Obgyn,CPT,10,operative_procedure,Operative,2
+20,Obgyn,CPT,1,calculated_age,Operative,2
+20,Obgyn,CPT,2,patient_gender,Operative,2
+20,Obgyn,CPT,3,assessment,E&M,3
+20,Obgyn,CPT,24,procedure,E&M,3
+20,Obgyn,ENM_MO,3,assessment,E&M,3
+20,Obgyn,ENM_MO,24,procedure,E&M,3
+20,Obgyn,ICD,17,pre_op_diagnosis,Operative,2
+20,Obgyn,ICD,3,assessment,E&M,3
+20,Obgyn,ICD,4,chief_complient,E&M,3
+20,Obgyn,ICD,27,history_of_illness,E&M,3
+20,Obgyn,MOD,5,description_of_procedure,Operative,2
+20,Obgyn,MOD,14,plan_and_prognosis,Operative,2
+20,Obgyn,MOD,16,post_op_diagnosis,Operative,2
+20,Obgyn,MOD,3,assessment,E&M,3
+20,Obgyn,MOD,4,chief_complient,E&M,3
+20,Obgyn,MOD,7,history,E&M,3
+20,Obgyn,MOD,27,history_of_illness,E&M,3
+21,Orthopaedic,CPT,17,pre_op_diagnosis,Operative,2
+21,Orthopaedic,CPT,16,post_op_diagnosis,Operative,2
+21,Orthopaedic,CPT,5,description_of_procedure,Operative,2
+21,Orthopaedic,ICD,17,pre_op_diagnosis,Operative,2
+21,Orthopaedic,ICD,16,post_op_diagnosis,Operative,2
+21,Orthopaedic,ICD,5,description_of_procedure,Operative,2
+21,Orthopaedic,MOD,17,pre_op_diagnosis,Operative,2
+21,Orthopaedic,MOD,16,post_op_diagnosis,Operative,2
+21,Orthopaedic,MOD,5,description_of_procedure,Operative,2
+22,Pediatrics,CPT,5,description_of_procedure,Operative,2
+22,Pediatrics,CPT,1,calculated_age,Operative,2
+22,Pediatrics,CPT,3,assessment,E&M,3
+22,Pediatrics,ENM_MO,24,procedure,E&M,3
+22,Pediatrics,ENM_MO,3,assessment,E&M,3
+22,Pediatrics,ICD,17,pre_op_diagnosis,Operative,2
+22,Pediatrics,ICD,3,assessment,E&M,3
+22,Pediatrics,ICD,4,chief_complient,E&M,3
+22,Pediatrics,ICD,25,vital_signs,E&M,3
+22,Pediatrics,ICD,27,history_of_illness,E&M,3
+22,Pediatrics,MOD,5,description_of_procedure,Operative,2
+22,Pediatrics,MOD,17,pre_op_diagnosis,Operative,2
+23,Rheumatology,CPT,5,description_of_procedure,Operative,2
+23,Rheumatology,ICD,17,pre_op_diagnosis,Operative,2
+23,Rheumatology,MOD,5,description_of_procedure,Operative,2
+23,Rheumatology,MOD,17,pre_op_diagnosis,Operative,2
+24,Pathology,CPT,5,description_of_procedure,Operative,2
+24,Pathology,CPT,1,calculated_age,Operative,2
+24,Pathology,CPT,2,patient_gender,Operative,2
+24,Pathology,ICD,17,pre_op_diagnosis,Operative,2
+24,Pathology,MOD,16,post_op_diagnosis,Operative,2
+25,Nephrology,CPT,5,description_of_procedure,Operative,2
+25,Nephrology,ICD,17,pre_op_diagnosis,Operative,2
+25,Nephrology,MOD,15,post_of_impression,Operative,2
+26,Cardiology,CPT,10,operative_procedure,Operative,2
+26,Cardiology,CPT,5,description_of_procedure,Operative,2
+26,Cardiology,ICD,17,pre_op_diagnosis,Operative,2
+26,Cardiology,ICD,16,post_op_diagnosis,Operative,2
+26,Cardiology,ICD,15,post_of_impression,Operative,2
+26,Cardiology,MOD,17,pre_op_diagnosis,Operative,2
+26,Cardiology,MOD,5,description_of_procedure,Operative,2
+26,Cardiology,MOD,14,plan_and_prognosis,Operative,2
+26,Cardiology,MOD,10,operative_procedure,Operative,2
+27,Family Medicine,CPT,5,description_of_procedure,Operative,2
+27,Family Medicine,CPT,5,description_of_procedure,Operative,2
+27,Family Medicine,CPT,1,calculated_age,Operative,2
+27,Family Medicine,CPT,3,assessment,E&M,3
+27,Family Medicine,ENM_MO,24,procedure,E&M,3
+27,Family Medicine,ENM_MO,3,assessment,E&M,3
+27,Family Medicine,ICD,17,pre_op_diagnosis,Operative,2
+27,Family Medicine,ICD,16,post_op_diagnosis,Operative,2
+27,Family Medicine,ICD,17,pre_op_diagnosis,Operative,2
+27,Family Medicine,ICD,3,assessment,E&M,3
+27,Family Medicine,ICD,4,chief_complient,E&M,3
+27,Family Medicine,ICD,25,vital_signs,E&M,3
+27,Family Medicine,ICD,27,history_of_illness,E&M,3
+27,Family Medicine,MOD,5,description_of_procedure,Operative,2
+27,Family Medicine,MOD,16,post_op_diagnosis,Operative,2
+27,Family Medicine,MOD,5,description_of_procedure,Operative,2
+27,Family Medicine,MOD,17,pre_op_diagnosis,Operative,2
+28,Physical Medicine And Rehabilitation,CPT,5,description_of_procedure,Operative,2
+28,Physical Medicine And Rehabilitation,ICD,17,pre_op_diagnosis,Operative,2
+28,Physical Medicine And Rehabilitation,MOD,5,description_of_procedure,Operative,2
+32,Allergy And Immunology,CPT,5,description_of_procedure,Operative,2
+32,Allergy And Immunology,CPT,10,operative_procedure,Operative,2
+32,Allergy And Immunology,ICD,17,pre_op_diagnosis,Operative,2
+32,Allergy And Immunology,ICD,16,post_op_diagnosis,Operative,2
+32,Allergy And Immunology,MOD,5,description_of_procedure,Operative,2
+33,Dermatology,CPT,5,description_of_procedure,Operative,2
+33,Dermatology,CPT,2,patient_gender,Operative,2
+33,Dermatology,ICD,16,post_op_diagnosis,Operative,2
+33,Dermatology,MOD,5,description_of_procedure,Operative,2
+33,Dermatology,MOD,16,post_op_diagnosis,Operative,2
+34,Medical Genetics,CPT,5,description_of_procedure,Operative,2
+34,Medical Genetics,ICD,17,pre_op_diagnosis,Operative,2
+34,Medical Genetics,MOD,15,post_of_impression,Operative,2
+35,Emergency Medicine,CPT,5,description_of_procedure,Operative,2
+35,Emergency Medicine,ICD,17,pre_op_diagnosis,Operative,2
+35,Emergency Medicine,ICD,16,post_op_diagnosis,Operative,2
+35,Emergency Medicine,MOD,5,description_of_procedure,Operative,2
+35,Emergency Medicine,MOD,16,post_op_diagnosis,Operative,2
+37,Hematology Oncology Radiation,CPT,5,description_of_procedure,Operative,2
+37,Hematology Oncology Radiation,CPT,1,calculated_age,Operative,2
+37,Hematology Oncology Radiation,CPT,2,patient_gender,Operative,2
+37,Hematology Oncology Radiation,ICD,17,pre_op_diagnosis,Operative,2
+37,Hematology Oncology Radiation,MOD,5,description_of_procedure,Operative,2
+38,Radiology,CPT,5,description_of_procedure,Operative,2
+38,Radiology,CPT,15,post_of_impression,Operative,2
+38,Radiology,CPT,1,calculated_age,Operative,2
+38,Radiology,CPT,2,patient_gender,Operative,2
+38,Radiology,ICD,17,pre_op_diagnosis,Operative,2
+38,Radiology,ICD,15,post_of_impression,Operative,2
+38,Radiology,MOD,17,pre_op_diagnosis,Operative,2
+42,Gynecology,CPT,17,pre_op_diagnosis,Operative,2
+42,Gynecology,CPT,16,post_op_diagnosis,Operative,2
+42,Gynecology,CPT,5,description_of_procedure,Operative,2
+42,Gynecology,ICD,17,pre_op_diagnosis,Operative,2
+42,Gynecology,ICD,16,post_op_diagnosis,Operative,2
+42,Gynecology,ICD,5,description_of_procedure,Operative,2
+42,Gynecology,MOD,17,pre_op_diagnosis,Operative,2
+42,Gynecology,MOD,16,post_op_diagnosis,Operative,2
+42,Gynecology,MOD,5,description_of_procedure,Operative,2

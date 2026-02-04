@@ -1,0 +1,39 @@
+speciality_id,speciality_name,facility_id,code_type,field_id,field_name,report_type,report_type_id
+13,Gastroenterology,5,ENM_MO,6,diagnosis,E&M,3
+13,Gastroenterology,5,ICD,6,diagnosis,E&M,3
+13,Gastroenterology,5,ICD,13,plan,E&M,3
+13,Gastroenterology,5,ICD,4,chief_complient,E&M,3
+13,Gastroenterology,5,ICD,25,vital_signs,E&M,3
+13,Gastroenterology,5,ICD,27,history_of_illness,E&M,3
+5,Internal Medicine,56,CPT,26,test_and_orders,E&M,3
+5,Internal Medicine,56,HCPCS,7,history,E&M,3
+5,Internal Medicine,56,HCPCS,11,physical_exam,E&M,3
+5,Internal Medicine,56,ICD,24,procedure,E&M,3
+5,Internal Medicine,56,MOD,4,chief_complient,E&M,3
+22,Pediatrics,68,HCPCS,3,assessment,E&M,3
+22,Pediatrics,68,HCPCS,24,procedure,E&M,3
+22,Pediatrics,68,MOD,3,assessment,E&M,3
+22,Pediatrics,68,MOD,24,procedure,E&M,3
+27,Family Medicine,68,HCPCS,3,assessment,E&M,3
+27,Family Medicine,68,HCPCS,24,procedure,E&M,3
+27,Family Medicine,68,MOD,3,assessment,E&M,3
+27,Family Medicine,68,MOD,24,procedure,E&M,3
+22,Pediatrics,68,HCPCS,24,procedure,E&M,3
+22,Pediatrics,68,HCPCS,3,assessment,E&M,3
+22,Pediatrics,68,MOD,3,assessment,E&M,3
+22,Pediatrics,68,MOD,24,procedure,E&M,3
+27,Family Medicine,68,HCPCS,24,procedure,E&M,3
+27,Family Medicine,68,HCPCS,3,assessment,E&M,3
+27,Family Medicine,68,MOD,3,assessment,E&M,3
+27,Family Medicine,68,MOD,24,procedure,E&M,3
+14,Ophthalmology,2,HCPCS,16,post_op_diagnosis,Operative,2
+14,Ophthalmology,2,HCPCS,10,operative_procedure,Operative,2
+14,Ophthalmology,2,ICD,5,description_of_procedure,Operative,2
+15,Pain Management,3,ICD,16,post_op_diagnosis,Operative,2
+15,Pain Management,3,ICD,15,post_of_impression,Operative,2
+13,Gastroenterology,4,CPT,14,plan_and_prognosis,Operative,2
+13,Gastroenterology,4,ICD,16,post_op_diagnosis,Operative,2
+13,Gastroenterology,5,ICD,16,post_op_diagnosis,Operative,2
+13,Gastroenterology,54,ICD,16,post_op_diagnosis,Operative,2
+15,Pain Management,87,ICD,16,post_op_diagnosis,Operative,2
+15,Pain Management,87,ICD,15,post_of_impression,Operative,2
